@@ -48,16 +48,24 @@ Procedure for Load test:
 7.   The motor is switched off by using DPST switch 1 after bringing all the rheostats to initial position.
 
 Tabulation for Open Circuit Test
+<img width="889" height="478" alt="BEE EXP 2 1" src="https://github.com/user-attachments/assets/d874f16e-4c4a-477c-a176-fbe02ab0387d" />
 
 Tabulation for Load Test:
+<img width="704" height="466" alt="BEE EXP 2 4" src="https://github.com/user-attachments/assets/42780ec6-984c-4f7f-8507-f37b121f42f7" />
+
 
 Model graph:
+<img width="1000" height="293" alt="BEE EXP 2 2" src="https://github.com/user-attachments/assets/80ddc71f-2a28-4f38-b458-1a96f3152317" />
+
 Calculation: 
+<img width="246" height="246" alt="BEE EXP 2 3" src="https://github.com/user-attachments/assets/051eead1-a74c-45d6-affd-75fd6834cd6b" />
 
-Open circuit characteristics
+Model graph:
+<img width="472" height="246" alt="BEE EXP 2 5" src="https://github.com/user-attachments/assets/3a5be6c1-3b37-49be-8a12-1d0f969c59c6" />
 
-  
-Load Characteristics:
+Observation table:
+<img width="246" height="246" alt="BEE EXP 2 6" src="https://github.com/user-attachments/assets/90283d97-c3d2-40a3-be6d-662915086b20" />
+
  
 Result:
 The load test on separately excited generators and to obtain the characteristics was verified.
