@@ -66,6 +66,7 @@ Model graph:
 Observation table:
 <img width="246" height="246" alt="BEE EXP 2 6" src="https://github.com/user-attachments/assets/90283d97-c3d2-40a3-be6d-662915086b20" />
 
+
  
 Result:
 The load test on separately excited generators and to obtain the characteristics was verified.
